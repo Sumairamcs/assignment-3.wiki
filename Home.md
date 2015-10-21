@@ -58,5 +58,8 @@ Welcome to the assignment-3 wiki!
 
 1  SQL database are primarily called as relational database ; where no sql databse are primarily called as non relational database 
 
-2 SQL database examples my  sql no sql database  examples manogoDB BIG tables radis ,raven 
+2 SQL database examples my  sql no sql database  examples manogoDB BIG tables radis ,ravenDB ,  
 
+3 sql database are predefined scheme and no sql are dynamic scheme for unstructured data . 
+
+4 
