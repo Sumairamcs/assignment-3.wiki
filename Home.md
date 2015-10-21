@@ -1,0 +1,49 @@
+Welcome to the assignment-3 wiki!
+
+
+# Relational database
+
+ ###  ADVANTAGES  
+
+1 ease of use 
+
+2 Flexibility 
+
+3 precision
+
+4 security
+
+5 Data independence 
+
+6 Data manipulation language 
+
+## Disadvantage
+
+1 slow in performance 
+
+2 data complexity 
+
+3 slow extraction of meaning from data
+
+4 broken keys and records 
+
+5 slow hardware performance 
+
+# NON Relational database 
+
+ADVANTAGES 
+
+1 Flexibility to use 
+
+2 Developer friendly 
+
+3 pushing the data will automatically 
+
+4 Friendly administrator 
+
+5 open source 
+
+6 technical support 
+
+
+
