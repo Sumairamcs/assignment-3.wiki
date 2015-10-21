@@ -1,6 +1,7 @@
 Welcome to the assignment-3 wiki!
 
 
+
 # Relational database
 
  ###  ADVANTAGES  
@@ -31,7 +32,7 @@ Welcome to the assignment-3 wiki!
 
 # NON Relational database 
 
-ADVANTAGES 
+### ADVANTAGES 
 
 1 Flexibility to use 
 
@@ -45,5 +46,17 @@ ADVANTAGES
 
 6 technical support 
 
+### Disadvantages 
 
+1 no relation between the tables 
+
+2 no stored procedures 
+
+3 backups 
+
+### SQL VS NO SQL 
+
+1  SQL database are primarily called as relational database ; where no sql databse are primarily called as non relational database 
+
+2 SQL database examples my  sql no sql database  examples manogoDB BIG tables radis ,raven 
 
