@@ -1,6 +1,6 @@
 Welcome to the assignment-3 wiki!
 
-
+name Sumsira Anwar
 
 # Relational database
 
